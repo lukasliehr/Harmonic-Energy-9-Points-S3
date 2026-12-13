@@ -1,5 +1,7 @@
 # The minimal harmonic energy of 9 points on S³
 
+> This repository is part of the ongoing project **Lean Verification and Computer-Assisted Proofs in Geometry**, led by Henry Cohn, Javier Gómez-Serrano, Liudmyla Kryvonos, Lukas Liehr, and Mitchell A. Taylor. The project homepage [lean-geometry.com](https://lean-geometry.com) provides links to various other repositories associated with the project.
+
 This repository contains a Lean 4 formalization of the solution to the minimization problem of the harmonic energy of
 $N=9$ points on the sphere $S^3$. The main theorem says that a regular pentagon on a great circle
 together with a square on the orthogonal great circle is the unique minimizer of the harmonic
